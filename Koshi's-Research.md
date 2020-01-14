@@ -15,6 +15,7 @@ https://www.iea.org/reports/global-ev-outlook-2019
 ## Environmental return
 * We can hypothetically estimate future CO2 reduction in Boston
 * CO2 emission in Boston (2014 Census) × assumption of expected avoidable CO2 emission (use same ratio of EV30@30: -6% in 2030)
+_*** Data fils as of Jan. 14th https://drive.google.com/file/d/150wM6a6H7u7l4Vwq4WYfS7HP4WZ19jnL/view?usp=sharing**_
 
 Notes:
 * We may visualize the transition of reduced amount in Boston (Similar to figure 3.9 or other types of visualization)
