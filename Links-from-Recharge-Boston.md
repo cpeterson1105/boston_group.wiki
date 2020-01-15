@@ -1,3 +1,5 @@
 * [Transit Oriented Development Explorer](https://mhpcenterforhousingdata.shinyapps.io/todex/) - Exploring density around transit stations
 * [WXY Accommodating Garage Orphans](http://wxystudio.com/uploads/1700017/1441308185862/GarageOrphanReport_v2.1_08182015.pdf) - Study on vehicles without access to reliable at-home charging in Jamaica Plain, Cambridge, & Somerville
 * [Parcel Viewer](http://app01.cityofboston.gov/parcelviewer/) - This is the application for publicly accessible tax assessment information that can help you find municipality owned assets
+* [VEH102 Contract](https://www.mass.gov/files/documents/2020/01/10/VEH102.pdf): Vendors are listed at the bottom and the PO links provide access to their pricing sheets.
+* [EVSE siting tool](https://www.atlasevhub.com/resource/seattle-evse-siting-model/) may be helpful. 
